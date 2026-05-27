@@ -1,6 +1,7 @@
 # Auditoria pública — Licitações do Executivo de Jequitinhonha/MG
 
 **Data do levantamento:** 27/05/2026
+**Versão:** 2 (atualizada com 2ª rodada de buscas + agente OSINT auxiliar)
 **Escopo:** Pesquisa em fontes públicas (PNCP, TCE-MG, MP-MG, Portal da Transparência, Diários Oficiais, imprensa) sobre licitações do Executivo Municipal de Jequitinhonha/MG, com foco nas figuras de **Nilo Barbuda Souto** (prefeito) e **Julimara Ramos Brito** (Secretária Municipal de Administração e Finanças).
 **Natureza:** Levantamento de **indícios e dados públicos**. NÃO constitui acusação de fraude. Determinação de ilícito compete a MP, TCE-MG, Polícia Civil/Federal e Judiciário.
 
@@ -14,9 +15,14 @@
 | **Prefeitura — CNPJ** | 18.083.659/0001-14 |
 | **Prefeito** | Nilo Barbuda Souto (PDT, nº 12) — reeleito em 2024 com 59,87% dos votos; gestão 2025–2028 |
 | **Idade/origem** | 74 anos, natural de Teófilo Otoni/MG |
-| **Cargo paralelo** | Presidente da diretoria executiva do **CIMVAJER** — Consórcio Intermunicipal do Vale do Jequitinhonha — biênio 2025/2026 |
+| **Cargo paralelo** | Presidente da diretoria executiva do **CIMVAJER** — Consórcio Intermunicipal Multifinalitário do Vale do Jequitinhonha e Mucuri — biênio 2025/2026 |
+| **Vice-prefeita** | Zé Rolinha (PT) — chapa "Com O Povo Para Fazer Mais" (PP, PODE, PSB, SOLIDARIEDADE, Fed. PT/PCdoB/PV, REPUBLICANOS, PDT) |
+| **Bens declarados (TSE 2024)** | R$ 2.699.185,51 |
+| **Empresa ativa em nome do prefeito** | **Hotel Souto** — CNPJ **51.705.202/0001-70** — aberto em 07/08/2023 — Rua Goiás, Araçuaí/MG — Hotelaria (CNAE 5510-8/01) — Microempresa (Simples Nacional), capital R$ 50 mil, titular único Nilo Barbuda Souto |
+| **Histórico empresarial declarado** | Administração de fazendas, empresa de sal mineral para bovinos, bananal, comércio de insumos agrícolas (campanha eleitoral 2024) |
 | **Secretária de Administração e Finanças** | Julimara Ramos Brito |
 | **Endereço da Secretaria** | Av. Pedro Ferreira, 159, Centro — (33) 3741-1312 |
+| **Recursos federais transferidos ao município** | R$ 328.870.862,46 (acumulado registrado no Portal da Transparência Federal) |
 
 Fontes: CNN Brasil; O Tempo; site oficial jequitinhonha.mg.gov.br; cimvajer.mg.gov.br.
 
@@ -81,7 +87,38 @@ A Prefeitura de Jequitinhonha — como municípiomembro do CIM-Jequitinhonha —
 2. Quais valores foram empenhados/pagos via essas atas?
 3. As empresas vencedoras nessas atas possuem vínculo com fornecedores recorrentes do município?
 
-**Esta é a linha de investigação mais promissora** identificada neste levantamento.
+**Esta é uma das linhas de investigação mais promissoras** identificada neste levantamento.
+
+---
+
+## 3-bis. Linha de investigação adicional — possível conflito de interesses (HOTEL SOUTO)
+
+O prefeito Nilo Barbuda Souto é **titular único** da microempresa **Hotel Souto** (CNPJ 51.705.202/0001-70, ativa desde 07/08/2023), com sede em Araçuaí/MG (município vizinho, no mesmo Vale do Jequitinhonha).
+
+**Pontos que precisam ser verificados (NÃO há comprovação de irregularidade nesta data):**
+
+1. A Prefeitura de Jequitinhonha, no exercício 2025–2026, contratou serviços de **hospedagem/diárias** para servidores e autoridades em viagens oficiais? Em quais hotéis? (cf. Chamamento Público 14/2026 — R$ 1.697.940 — "serviços de alimentação e hospedagem")
+2. Algum órgão consorciado a Nilo Souto (CIMVAJER, CIM-Jequitinhonha) contratou hospedagem em Araçuaí no Hotel Souto?
+3. Há nota de empenho da Prefeitura de Jequitinhonha em nome do CNPJ 51.705.202/0001-70?
+4. Há registro do Hotel Souto como fornecedor cadastrado de qualquer ente do Vale?
+
+A Lei 14.133/2021 (Nova Lei de Licitações) **veda** (art. 14) a participação direta ou indireta em licitação de "agente público de órgão ou entidade licitante" e seu cônjuge, companheiro ou parentes em linha reta, colateral ou por afinidade até o terceiro grau. Contratação direta da empresa do prefeito pelo município que ele gere é, em regra, **vedada por lei**.
+
+**O que fazer:** pedir, via LAI (Lei 12.527/2011), à Prefeitura de Jequitinhonha a **lista completa de empenhos pagos a hotéis e estabelecimentos de hospedagem** em 2025-2026, com CNPJ dos beneficiários. E a mesma consulta ao CIMVAJER.
+
+---
+
+## 3-ter. Antecedente — MPMG já intervém na Prefeitura (gestão anterior, 2023)
+
+Em **02/03/2023**, a pedido do MPMG (Promotor Alexsander Siqueira Silva, Comarca de Jequitinhonha), a Justiça **suspendeu inscrições do Concurso Público nº 01/2022** da Prefeitura de Jequitinhonha, com multa diária de R$ 500 (escalonada a R$ 1.000 após 15 dias, teto R$ 50.000).
+
+| Item | Dado |
+|------|------|
+| Motivo | Edital omitiu cargos de **procurador municipal e assessor jurídico** previstos em sentença de **Ação Civil Pública de 2019** |
+| Decisão | Justiça suspendeu o concurso até retificação |
+| Gestão | **Anterior** (concurso de 2022/2023) — NÃO é a gestão atual de Nilo Souto, mas demonstra histórico de litígio MP-Prefeitura |
+
+Importante para o presente levantamento: mostra que o **MPMG já entrou contra a Prefeitura** por descumprimento de decisão judicial em matéria de pessoal/gestão.
 
 ---
 
@@ -95,9 +132,10 @@ Editais publicados pela Prefeitura de Jequitinhonha (CNPJ 18.083.659/0001-14) lo
 | 011/2026 | PNCP-18083659000114-1-000037-2026 | 01/06/2026 | R$ 4.804.776,00 | Registro de preços — material de escritório/expediente |
 | 14/2026 (Chamamento) | PNCP-18083659000114-1-000022-2026 | 31/12/2026 | R$ 1.697.940,00 | Serviços de alimentação e hospedagem |
 
-**Observações para auditoria:**
-- O valor de R$ 4,80 mi em material de escritório para um município de ~24 mil habitantes é alto e merece comparação com municípios de porte similar.
-- O chamamento público com abertura em 31/12/2026 (último dia do exercício) é atípico e deve ser observado.
+**Observações para auditoria (red flags formais a verificar):**
+- **R$ 4,80 milhões em material de escritório** para um município de ~24 mil habitantes é valor que destoa da média. Comparar com municípios de porte similar (Salto da Divisa, Almenara, Pedra Azul, Joaíma) — pode ser superdimensionamento ou pode ser legítimo se incluir todas as escolas/postos. Pedir o **Termo de Referência (TR)** via LAI.
+- O **Chamamento Público 14/2026 (R$ 1.697.940, hospedagem e alimentação)** com abertura em 31/12/2026 (último dia do exercício) é atípico — chamamentos com abertura no fim do ano às vezes mascaram contratos já feitos. **Verificar particularmente** se o Hotel Souto (CNPJ 51.705.202/0001-70 — empresa do prefeito) participou, foi credenciado ou recebeu empenho dentro deste chamamento.
+- O **Pregão 010/2026 (R$ 1.427.263, enxoval — cama/mesa/banho/tecidos)** também tem porte alto: em municípios pequenos esse tipo de aquisição costuma envolver hospitais municipais. Cruzar com a Secretaria Municipal de Saúde e o relatório SIOPS.
 
 Para inventário completo (incluindo dispensas, inexigibilidades e processos antigos) é preciso baixar manualmente os PDFs do `jequitinhonha.mg.gov.br/licitacao/` — a página retornou 403 ao acesso automatizado neste levantamento.
 
@@ -121,6 +159,26 @@ Nenhuma envolveu o Executivo Municipal de Jequitinhonha.
 - **Jenipapo de Minas/MG** (Vale): MP-MG denunciou esquema de fraude em compra de medicamentos. **Não relacionado a Jequitinhonha**.
 
 Esses casos **não** atingem Jequitinhonha. São listados apenas para mostrar o padrão regional de irregularidades em licitações.
+
+---
+
+## 6-bis. Contexto regional — crise fiscal e desavença com Estado
+
+Em 2025–2026 vários municípios do Vale assinaram manifestos coletivos denunciando **"apropriação indébita"** de recursos estaduais por parte do Governo de MG, afetando o pagamento de folhas municipais. A Prefeitura de Jequitinhonha aderiu a esses manifestos. Fontes: aconteceunovale.com.br (p=133668 e p=134261).
+
+**Implicação para a auditoria:** crise fiscal aguda historicamente **eleva** o risco de:
+- Dispensas emergenciais sem competição
+- Adesões a atas de registro de preços alheias (caroneamento)
+- Atrasos em pagamentos a fornecedores (com possibilidade de seleção de quem aceita receber depois)
+- Operações de antecipação de receita
+
+Esses pontos são auditáveis no Portal da Transparência municipal e via LAI.
+
+---
+
+## 6-ter. Tragédia familiar com possível impacto na gestão (registro factual)
+
+Em **04/05/2026**, o filho do prefeito, **Fernando Moreira Souto** (36, veterinário), faleceu em queda de avião de pequeno porte em Belo Horizonte. A Prefeitura decretou três dias de luto oficial. Coberturas: Metrópoles, O Tempo, Hoje em Dia. Esse fato é mencionado apenas como contexto factual; não há, neste levantamento, qualquer indício de relação com licitações.
 
 ---
 
@@ -222,3 +280,27 @@ Se você quer ir mais a fundo de forma metodicamente correta, a sequência suger
 3. **O fato de que o CIM-Jequitinhonha (sediado em Diamantina) teve licitações suspensas pelo TCE-MG** **NÃO** equivale a dizer que a Prefeitura de Jequitinhonha cometeu fraude — equivale a dizer que **o consórcio do qual a Prefeitura é membro** teve licitações suspensas. A responsabilização (se houver) depende de apuração específica.
 4. Eventuais denúncias devem ser feitas pelos canais oficiais (CGU, MP-MG, TCE-MG, Polícia Civil), preferencialmente com **documentação anexada** (cópia de editais, contratos, notas de empenho).
 5. Sob a **LAI (Lei 12.527/2011)** qualquer cidadão pode pedir à Prefeitura, em até 20 dias prorrogáveis, cópia integral de qualquer licitação, contrato ou ato administrativo.
+
+---
+
+## 11. Resumo das limitações técnicas do levantamento automatizado
+
+A pesquisa automatizada deste dossiê encontrou bloqueios de **CDN/Cloudflare e WAFs** em diversos portais oficiais críticos. Especificamente, NÃO foi possível acessar via fetcher programático:
+
+- `jequitinhonha.mg.gov.br/licitacao/` (HTTP 403)
+- `jequitinhonha.mg.gov.br/uploads/licitacao/*.pdf` (HTTP 403)
+- `app2.licitardigital.com.br/*` (HTTP 403, Cloudflare challenge)
+- `app.licitardigital.com.br/*` (HTTP 403)
+- `arquivos.licitardigital.com.br/*` (PDFs em formato binário sem OCR)
+- `portaldatransparencia.gov.br/*` (HTTP 405 nas URLs de consulta detalhada — exige sessão JS)
+- `pncp.gov.br/app/editais` (Single Page App — sem render via fetcher)
+- `pncp.gov.br/api/consulta/v1/*` (HTTP 404 nas chamadas diretas — exige headers específicos)
+- `cidadesmg.com.br/portaltransparencia/*` (sem dados 2025/2026; portal antigo)
+- `diariomunicipal.com.br/amm-mg/pesquisar` (interface vazia, requer JS)
+- `tcjuris.tce.mg.gov.br/Home/BaixarArquivoArq*` (HTTP 503)
+- `camarajequitinhonha.mg.gov.br/*` (HTTP 403)
+- `jequitinhonha.mg.leg.br/*` (ECONNREFUSED)
+- `escavador.com/nomes/nilo-barbuda-souto*` (HTTP 403)
+- `jusbrasil.com.br/processos/nome/*` (HTTP 403)
+
+**Conclusão metodológica:** o bloqueio NÃO indica que não existam evidências — indica apenas que essas evidências exigem acesso humano (navegador, login, captcha) ou requisição formal via LAI. O roteiro da seção 8 deste dossiê é a forma correta de superar essas barreiras.
